@@ -134,6 +134,7 @@ Codex and Gemini CLI.
 | [Mem0](https://github.com/mem0ai/mem0) | 69,609 | Python | Apache-2.0 | 2026-11 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,673 | Go | Apache-2.0 | 2026-11 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 375 | TypeScript | Apache-2.0 | 2026-11 | Self-hosted Managed Agents API implementation |
+| [Sage x402 MCP Gateway](https://github.com/mazhic87/sage-x402-mcp-tools) | 1 | JavaScript | MIT | 2026-11 | Streamable HTTP MCP gateway (`https://sagex402.xyz/mcp`) & 38 pay-per-call x402 APIs for frontier LLMs, Solana DeFi, and Polymarket settled in USDC |
 
 ## Safety, Security & Evaluation
 
