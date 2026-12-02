@@ -134,6 +134,7 @@ Codex and Gemini CLI.
 | [Mem0](https://github.com/mem0ai/mem0) | 69,609 | Python | Apache-2.0 | 2026-11 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,673 | Go | Apache-2.0 | 2026-11 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 375 | TypeScript | Apache-2.0 | 2026-11 | Self-hosted Managed Agents API implementation |
+| [Newsatoshi Commons](https://github.com/theguysaccount/newsatoshi-commons) | 1 | Rust | PolyForm-Noncommercial-1.0.0 | 2026-12 | 0%-fee Base/OP/Arb USDC PayWords ($0.0077/1k HTTP 402 calls), 54 zero-auth MCP tools & verifiable agent SLA escrow |
 
 ## Safety, Security & Evaluation
 
