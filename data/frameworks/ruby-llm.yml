@@ -1,0 +1,4 @@
+name: RubyLLM
+repo: https://github.com/crmne/ruby_llm
+section: Core Frameworks
+description: Ruby AI framework with agents persisted in Rails models
