@@ -1,0 +1,4 @@
+name: TraceMetis
+repo: https://github.com/Tencent/TraceMetis
+section: Safety, Security & Evaluation
+description: Reconstructs means-end goal trees from agent logs
