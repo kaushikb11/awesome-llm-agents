@@ -115,6 +115,7 @@ Codex and Gemini CLI.
 | --- | ---: | --- | --- | --- | --- |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | 53,056 | Python | MIT | 2026-11 | Connects LLMs to 160+ data sources |
 | [Haystack](https://github.com/deepset-ai/haystack) | 27,128 | Python | Apache-2.0 | 2026-11 | Composable pipelines for search and RAG |
+| [Wikidata Entity Knowledge Graph MCP](https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp) | 0 | TypeScript | MIT | 2026-12 | Zero-key MCP server for live Wikidata entity claims, summaries, and company identifiers |
 
 ## Memory & Context
 
