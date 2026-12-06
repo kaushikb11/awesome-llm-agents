@@ -173,6 +173,7 @@ Codex and Gemini CLI.
 | [GNAP](https://github.com/farol-team/gnap) | 87 | — | MIT | 2026-03 | Git-native protocol draft for agent coordination |
 | [agent-opt](https://github.com/future-agi/agent-opt) | 73 | Python | Apache-2.0 | 2026-06 (archived) | Optimizes prompts and agent workflows |
 | [AVP](https://github.com/VectorArc/avp-python) | 30 | Python | Apache-2.0 | 2026-04 | Transfers KV-cache between agents, not text |
+| [SpecStream](https://specstream.ai) | Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server. | API Key | Yes | REST / MCP | Active |
 
 ## Autonomous Agents (2023 wave)
 
