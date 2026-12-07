@@ -1,0 +1,4 @@
+name: agentest
+repo: https://github.com/srpadmanabhuni/agentest
+section: Safety, Security & Evaluation
+description: 165 tests on recorded agent traces, no LLM judge
