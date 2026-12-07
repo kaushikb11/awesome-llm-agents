@@ -1,0 +1,4 @@
+name: Locus
+repo: https://github.com/oracle/locus
+section: Multi-Agent Orchestration
+description: Multi-agent SDK where tool actions pass a policy gate first
