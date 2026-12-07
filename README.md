@@ -100,6 +100,7 @@ Codex and Gemini CLI.
 | [Agon](https://github.com/AutoResearch-Factory/Agon) | 58 | Python | MIT | 2026-10 | Claude Code plugin for autonomous research loops |
 | [TeamHero](https://github.com/sagiyaacoby/TeamHero) | 38 | JavaScript | MIT | 2026-11 | Manage agents like a team, with structured roles |
 | [OpenSepia](https://github.com/CelaenoIndustry/OpenSepia) | 35 | Python | MIT | 2026-03 | Nine Claude agents running as an agile team |
+| [Agent Primitives (ap)](https://github.com/xgbtxy/ap) | 2 | Rust | MIT | 2026-12 | Zero-dependency pure-Rust CLI & 38-tool MCP server for coding-agent harnesses: 10-language Tree-sitter AST slicing, log compression (`sieve`), 6-gate verification, and SQLite FTS5 memory |
 
 ## Low-Code & Visual Builders
 
