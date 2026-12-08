@@ -1,0 +1,5 @@
+# data/frameworks/mao.yml
+name: Mao
+repo: https://github.com/DC-ET/mao
+section: Agent Infrastructure
+description: Self-hosted team agent platform with per-call cost control
