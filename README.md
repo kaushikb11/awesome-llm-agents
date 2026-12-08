@@ -135,6 +135,8 @@ Codex and Gemini CLI.
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,691 | Go | Apache-2.0 | 2026-12 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 385 | TypeScript | Apache-2.0 | 2026-12 | Self-hosted Managed Agents API implementation |
 
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | 1 | TypeScript | MIT | 2026-12 | Ed25519 prepaid spend-only MCP (`https://imbawallet.com/mcp/docs` keyless + `/mcp/spend`) for virtual Visa/MC cards, 150+ eSIMs & 20,000+ gift cards with zero crypto-withdrawal endpoints |
+
 ## Safety, Security & Evaluation
 
 | Project | Stars | Language | License | Updated | Description |
