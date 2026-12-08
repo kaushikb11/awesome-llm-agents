@@ -1,0 +1,4 @@
+name: FastAgent
+repo: https://github.com/fastagent-sh/fastagent
+section: Agent Infrastructure
+description: Durable TypeScript agent runtime with HITL and sandboxes
