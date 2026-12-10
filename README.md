@@ -134,6 +134,7 @@ Codex and Gemini CLI.
 | [Mem0](https://github.com/mem0ai/mem0) | 70,105 | Python | Apache-2.0 | 2026-12 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,691 | Go | Apache-2.0 | 2026-12 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 385 | TypeScript | Apache-2.0 | 2026-12 | Self-hosted Managed Agents API implementation |
+| [MCPMails](https://github.com/FlicLabs/mcpmails) | — | JavaScript | MIT | 2026-12 | Streamable HTTP MCP, free 1-click @sandbox inbox & x402 Base USDC router for physical USPS mail and Rust Stalwart email |
 
 ## Safety, Security & Evaluation
 
