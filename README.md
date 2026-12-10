@@ -20,6 +20,7 @@ To suggest a project, see [CONTRIBUTING.md](CONTRIBUTING.md) — entries live in
 - [Research & Experimental](#research-experimental) (7)
 - [Autonomous Agents (2023 wave)](#autonomous-agents-2023-wave) (4)
 - [Inactive](#inactive) (5)
+- [oleg-x402-tools](https://x402.fored.id) - Production AI agent verification & developer utilities suite exposing 346 HTTP routes and 687 remote MCP tools (`https://x402.fored.id/mcp`) with x402 Base USDC & Tempo MPP micropayments.
 
 ## Core Frameworks
 
