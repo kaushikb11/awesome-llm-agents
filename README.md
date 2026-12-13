@@ -134,6 +134,7 @@ Codex and Gemini CLI.
 | [Mem0](https://github.com/mem0ai/mem0) | 70,427 | Python | Apache-2.0 | 2026-12 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,706 | Go | Apache-2.0 | 2026-12 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 393 | TypeScript | Apache-2.0 | 2026-12 | Self-hosted Managed Agents API implementation |
+| [ClawCall](https://github.com/ClawCall-Dev/ClawCall) | 10 | TypeScript | MIT | 2026-12 | Hosted OAuth 2.1 MCP server and agent plugins (Claude, Cursor, OpenClaw, Hermes, Pi, Pi Durable) for real US +1 phone calling |
 
 ## Safety, Security & Evaluation
 
