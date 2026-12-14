@@ -1,0 +1,4 @@
+name: Agent Barn
+repo: https://github.com/aai-labs/agent-barn
+section: Agent Infrastructure
+description: Self-hosted control plane for agent teams on Kubernetes
