@@ -1,0 +1,4 @@
+name: MCPMails
+repo: https://github.com/FlicLabs/mcpmails-mcp
+section: Agent Infrastructure
+description: USPS mail and domain email through a hosted MCP server
