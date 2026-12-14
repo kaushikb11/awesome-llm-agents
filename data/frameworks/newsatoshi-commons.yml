@@ -1,0 +1,4 @@
+name: Newsatoshi Commons
+repo: https://github.com/theguysaccount/newsatoshi-commons
+section: Agent Infrastructure
+description: PayWords gateway for metered HTTP 402 calls and agent escrow
