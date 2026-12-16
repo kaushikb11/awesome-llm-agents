@@ -1,0 +1,4 @@
+name: Watchman
+repo: https://github.com/incordai/Watchman
+section: CLI Agent Harnesses
+description: Coding agent orchestration with shared memory and auditing
