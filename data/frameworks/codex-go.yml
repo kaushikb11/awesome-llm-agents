@@ -1,0 +1,4 @@
+name: codex go
+repo: https://github.com/chongyangzhang92-hub/codex-go
+section: CLI Agent Harnesses
+description: Android Codex CLI runtime with VirtualDisplay UI automation
