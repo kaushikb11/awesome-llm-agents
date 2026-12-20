@@ -1,0 +1,4 @@
+name: KYB
+repo: https://github.com/alex09x/kyb
+section: Memory & Context
+description: Git history for agent decisions, tasks and incidents
