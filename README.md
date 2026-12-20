@@ -78,6 +78,7 @@ To suggest a project, see [CONTRIBUTING.md](CONTRIBUTING.md) — entries live in
 | [Hivekeep](https://github.com/MarlBurroW/hivekeep) | 97 | TypeScript | MIT | 2026-12 | Self-hosted team of persistent personal agents |
 | [OpenAcme](https://github.com/sandydasari/openacme) | 90 | TypeScript | MIT | 2026-07 | Role-specialized agents that self-organize |
 | [auto-co](https://github.com/NikitaDmitrieff/auto-co-meta) | 52 | TypeScript | MIT | 2026-06 | 14 agents run a company in a continuous loop |
+| [ReMynd](https://remyndai.com) | - | - | Freemium | - | Local photographic memory for your Mac and your AI agents. |
 
 ## CLI Agent Harnesses
 
