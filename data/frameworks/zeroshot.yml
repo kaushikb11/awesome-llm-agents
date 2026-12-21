@@ -1,0 +1,4 @@
+name: zeroshot
+repo: https://github.com/the-open-engine/zeroshot
+section: CLI Agent Harnesses
+description: Directed cyclic graph meta-factory for software factories
