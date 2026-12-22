@@ -1,0 +1,4 @@
+name: jargo
+repo: https://github.com/gojargo/jargo
+section: Core Frameworks
+description: Real-time voice agents in Go with turn-taking and barge-in
