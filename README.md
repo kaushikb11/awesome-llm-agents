@@ -203,3 +203,5 @@ readers benefit from knowing their status.
 
 [CC0 1.0 Universal](LICENSE) — to the extent possible under law, the contributors
 have waived all copyright and related rights to this work.
+
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, and audio models) with a hosted remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`), CLI, and multi-language SDKs for building AI agents.
