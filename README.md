@@ -151,6 +151,7 @@ Codex and Gemini CLI.
 | Project | Stars | Language | License | Updated | Description |
 | --- | ---: | --- | --- | --- | --- |
 | [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) | 4,887 | Python | MIT | 2026-11 | Autonomous data science without fixed workflows |
+| [CXRove MCP](https://github.com/amitcis-droid/cxrove-mcp) | - | TypeScript | MIT | 2026-12 | 24/7 AI voice receptionists, phone numbers, knowledge bases, and hosted Streamable HTTP MCP v2 server (OAuth 2.1 PKCE) |
 | [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | 1,587 | Python | AGPL-3.0 | 2026-12 | Autonomous pentesting across web, cloud and AD |
 | [RAI](https://github.com/RobotecAI/rai) | 642 | Python | Apache-2.0 | 2026-12 | Agent framework for robotics, built on ROS 2 |
 | [CleverBee](https://github.com/SureScaleAI/cleverbee) | 300 | Python | AGPL-3.0 | 2026-01 | Deep research agent that browses with Playwright |
