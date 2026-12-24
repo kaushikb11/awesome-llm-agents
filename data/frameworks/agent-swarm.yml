@@ -1,0 +1,4 @@
+name: Agent Swarm
+repo: https://github.com/desplega-ai/agent-swarm
+section: Multi-Agent Orchestration
+description: Lead agent routes work to isolated Docker workers
