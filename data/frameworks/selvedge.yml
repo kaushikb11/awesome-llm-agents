@@ -1,0 +1,4 @@
+name: Selvedge
+repo: https://github.com/masondelan/selvedge
+section: Memory & Context
+description: Local decision history with rejected paths and revisions
