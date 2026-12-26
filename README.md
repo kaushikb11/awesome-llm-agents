@@ -70,6 +70,7 @@ To suggest a project, see [CONTRIBUTING.md](CONTRIBUTING.md) — entries live in
 | [CAMEL](https://github.com/camel-ai/camel) | 18,145 | Python | Apache-2.0 | 2026-12 | Role-playing agents for studying agent society |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI) | 10,560 | Python | MIT | 2026-12 | Multi-agent workflows with self-reflection |
 | [OpenAgents](https://github.com/openagents-org/openagents) | 4,575 | TypeScript | Apache-2.0 | 2026-12 | Agent networks over WebSocket, gRPC, MCP and A2A |
+| [Alook](https://github.com/alookai/alook) | 1,700 | TypeScript | Apache-2.0 | 2026-12 | Multiplayer team chat rooms coordinating local Claude Code, Codex, and OpenCode agents |
 | [hcom](https://github.com/aannoo/hcom) | 728 | Rust | MIT | 2026-11 | Agents message and spawn each other in terminals |
 | [Markus](https://github.com/markus-global/markus) | 217 | TypeScript | Apache-2.0 | 2026-12 | Agents coordinate and review each other's work |
 | [CommonGround Kernel](https://github.com/Intelligent-Internet/CommonGround) | 153 | Python | Apache-2.0 | 2026-05 | Postgres-backed shared substrate for agent teams |
