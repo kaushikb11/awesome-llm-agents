@@ -1,0 +1,4 @@
+name: Plex AI
+repo: https://github.com/pnetcloud/plex-ai
+section: CLI Agent Harnesses
+description: Coding-agent profiles with validated task handoffs
