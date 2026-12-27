@@ -1,0 +1,4 @@
+name: Manifest
+repo: https://github.com/mnfst/llm-gateway
+section: Agent Infrastructure
+description: Self-hosted LLM gateway with a spending limit per key
