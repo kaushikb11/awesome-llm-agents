@@ -1,0 +1,4 @@
+name: MartLLM
+repo: https://github.com/AL-Global-Org/martllm-claude-plugin
+section: Agent Infrastructure
+description: Finds the cheapest seller and quotes it before the call
