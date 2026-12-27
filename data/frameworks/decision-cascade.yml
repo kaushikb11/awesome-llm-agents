@@ -1,0 +1,4 @@
+name: decision-cascade
+repo: https://github.com/slavabars/decision-cascade
+section: Agent Infrastructure
+description: Local typed decisions (Noul/Choice/Score) for agents
