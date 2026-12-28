@@ -1,0 +1,4 @@
+name: TulipFarm
+repo: https://github.com/TulipFarm/tulipfarm
+section: Domain-Specific Agents
+description: Self-hosted agent workspace with approvals on table edits
