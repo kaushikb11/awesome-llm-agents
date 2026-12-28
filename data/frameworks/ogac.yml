@@ -1,0 +1,4 @@
+name: OGAC
+repo: https://github.com/off-grid-ai/OGAC
+section: Domain-Specific Agents
+description: Builds and runs small-firm automations from plain words
