@@ -1,0 +1,4 @@
+name: xopc
+repo: https://github.com/xopcai/xopc
+section: Core Frameworks
+description: Local-first personal agent with governed memory
