@@ -1,0 +1,4 @@
+name: CADground
+repo: https://github.com/flatlogic/cadground
+section: Domain-Specific Agents
+description: 3D scan inspection and editable CAD reconstruction
