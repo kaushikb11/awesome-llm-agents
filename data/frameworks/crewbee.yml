@@ -1,0 +1,4 @@
+name: CrewBee
+repo: https://github.com/CrewBeeLab/CrewBee
+section: Multi-Agent Orchestration
+description: Agent Team definition & multi-context parallel execution
