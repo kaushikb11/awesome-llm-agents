@@ -1,0 +1,4 @@
+name: oxid
+repo: https://github.com/ops0-ai/oxid
+section: Agent Infrastructure
+description: Runs Terraform/OpenTofu with per-resource locks for agents
