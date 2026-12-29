@@ -1,0 +1,4 @@
+name: OpenDive
+repo: https://github.com/elreco/opendive
+section: Domain-Specific Agents
+description: Control desktop apps by voice or text with local models.
