@@ -1,0 +1,4 @@
+name: OmniRouterAI
+repo: https://github.com/raxiomlab/omni-router-ai
+section: Agent Infrastructure
+description: LLM gateway with smart routing, RBAC and MCP support
