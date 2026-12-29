@@ -1,0 +1,4 @@
+name: PenguinHarness
+repo: https://github.com/Prism-Shadow/penguin-harness
+section: Core Frameworks
+description: Self-evolving agent harness with built-in RSI and evals
