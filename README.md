@@ -134,6 +134,7 @@ Codex and Gemini CLI.
 | [Mem0](https://github.com/mem0ai/mem0) | 71,022 | Python | Apache-2.0 | 2026-12 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,725 | Go | Apache-2.0 | 2026-12 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 407 | TypeScript | Apache-2.0 | 2026-12 | Self-hosted Managed Agents API implementation |
+| [ChronoVM](https://github.com/apenugon/chronovm) | — | Rust / Python / TS | Apache-2.0 (SDKs) | 2026-12 | Bare-metal Linux 6.12 KVM microVMs & Tier-0 Wasm sandboxes for parallel agent swarms (~2 ms RAM+disk forks, 50 ms 3-way Merkle merge, `$0/hr` HITL freeze, Official MCP `https://chronovm.com/mcp`). |
 
 ## Safety, Security & Evaluation
 
