@@ -131,6 +131,7 @@ Codex and Gemini CLI.
 
 | Project | Stars | Language | License | Updated | Description |
 | --- | ---: | --- | --- | --- | --- |
+| [AetherComputee](https://aethercomputee.com) | Free OpenAI & Anthropic-compatible AI API gateway (5M free tokens/day, 50M/month, no CC) — `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, `claude-fable-5.2` (20 req/day) |
 | [Mem0](https://github.com/mem0ai/mem0) | 71,022 | Python | Apache-2.0 | 2026-12 | Memory layer that persists across agent sessions |
 | [AgentField](https://github.com/Agent-Field/agentfield) | 2,725 | Go | Apache-2.0 | 2026-12 | Agent identity and RPC using W3C DIDs |
 | [openma](https://github.com/openma-ai/open-managed-agents) | 407 | TypeScript | Apache-2.0 | 2026-12 | Self-hosted Managed Agents API implementation |
