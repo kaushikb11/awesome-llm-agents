@@ -1,0 +1,4 @@
+name: Paddock
+repo: https://github.com/wenfengwang/paddock
+section: CLI Agent Harnesses
+description: Claude Code, Codex or Pi as always-on, self-editing agents
