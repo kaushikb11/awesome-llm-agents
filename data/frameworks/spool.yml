@@ -1,0 +1,4 @@
+name: Spool
+repo: https://github.com/ashlrai/spool
+section: CLI Agent Harnesses
+description: Pools coding agents and compute; checks their changes
